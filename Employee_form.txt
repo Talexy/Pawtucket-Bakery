@@ -1,0 +1,7 @@
+Employee fill out form
+Name
+Telephone no
+Address
+Gender
+Sign in time                       sign out time
+signature
